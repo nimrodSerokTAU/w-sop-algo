@@ -1,6 +1,6 @@
-from src.w_sop.evo_model import EvoModel
-from src.w_sop.gap_interval import compute_gap_intervals
-from src.w_sop.matrix import load_matrix, translate_to_matrix_index
+from w_sop.evo_model import EvoModel
+from w_sop.gap_interval import compute_gap_intervals
+from w_sop.matrix import load_matrix, translate_to_matrix_index
 
 
 class NaiveSPScore:

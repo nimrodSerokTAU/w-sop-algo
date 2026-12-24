@@ -11,9 +11,9 @@ import random
 import pytest
 
 from helpers import ALPHABET, TOL
-from src.w_sop.evo_model import EvoModel
-from src.w_sop.sop.efficient import SPScore
-from src.w_sop.sop.intergroup import IntergroupSPScore
+from w_sop.evo_model import EvoModel
+from w_sop.sop.efficient import SPScore
+from w_sop.sop.intergroup import IntergroupSPScore
 
 INTERGROUP_MODELS = [('BLOSUM50', -10, -0.5), ('BLOSUM62', -11, -1), ('BLOSUM62', -11, 0)]
 RANDOM_CASES = 1000

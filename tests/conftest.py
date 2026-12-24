@@ -4,10 +4,10 @@ from typing import NamedTuple
 import pytest
 
 from helpers import MODELS
-from src.w_sop.evo_model import EvoModel
-from src.w_sop.sop.efficient import SPScore
-from src.w_sop.sop.naive import NaiveSPScore
-from src.w_sop.sop.ranwez import OrigSPScore
+from w_sop.evo_model import EvoModel
+from w_sop.sop.efficient import SPScore
+from w_sop.sop.naive import NaiveSPScore
+from w_sop.sop.ranwez import OrigSPScore
 
 
 class Scorers(NamedTuple):

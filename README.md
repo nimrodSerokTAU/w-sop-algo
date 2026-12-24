@@ -139,6 +139,7 @@ IntergroupSPScore(model).compute_efficient_intergroup_w_sp(alignment[:2], alignm
 
 ```
 pyproject.toml             package metadata, dependencies and pytest settings
+LICENSE                    MIT license
 src/w_sop/                 the package
   __init__.py              exports EvoModel and the four scorers
   sop/
@@ -151,10 +152,6 @@ src/w_sop/                 the package
   matrix.py                reading substitution matrices (load_matrix)
   data/                    BLOSUM50 and BLOSUM62 matrices
   msa.py                   MSA container with FASTA read/write
-  tree/                    tree code for tree-based sequence weights (not used by the scorers yet)
-    node.py                tree node
-    newick.py              Newick parsing and writing
-    distances.py           p-distance and Kimura distance between aligned sequences
 tests/
   conftest.py              the `model` fixture: every scorer for each scoring model
   helpers.py               brute-force SoP, random alignments, edge cases
@@ -185,3 +182,8 @@ also run without installing the package.
   `wSoP(all) - wSoP(group 1) - wSoP(group 2)`, and (with `ge_cost = 0`) against a port of MAFFT's
   `intergroup_score`. It also checks symmetry, empty groups and rejection of unaligned groups.
 - `test_hand_checked.py`: small hand-checked alignments with known scores.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The code may be used, modified and redistributed for any purpose, including
+commercial use, as long as the copyright and license notice is kept.

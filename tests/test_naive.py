@@ -11,7 +11,7 @@ import random
 import pytest
 
 from helpers import EDGE_CASES, RANDOM_CASES, TOL, brute_force_components, random_alignment
-from src.w_sop.sop.naive import NaiveSPScore
+from w_sop.sop.naive import NaiveSPScore
 
 
 def check_naive_components(naive: NaiveSPScore, alignment: list[str], w: list[float], go_cost: float, ge_cost: float):

@@ -1,9 +1,9 @@
 
 """Small hand-checked alignments with known naive wSoP scores, compared with the efficient wSoP."""
-from src.w_sop.evo_model import EvoModel
-from src.w_sop.msa import MSA
-from src.w_sop.sop.efficient import SPScore
-from src.w_sop.sop.naive import NaiveSPScore
+from w_sop.evo_model import EvoModel
+from w_sop.msa import MSA
+from w_sop.sop.efficient import SPScore
+from w_sop.sop.naive import NaiveSPScore
 
 
 def test_compute_sp_s_and_sp_ge_w_a():  # our function

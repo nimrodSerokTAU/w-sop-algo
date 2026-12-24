@@ -1,5 +1,5 @@
-from src.w_sop.evo_model import EvoModel
-from src.w_sop.matrix import load_matrix, translate_to_matrix_index
+from w_sop.evo_model import EvoModel
+from w_sop.matrix import load_matrix, translate_to_matrix_index
 
 """
     implementation of Ranwez's functions:

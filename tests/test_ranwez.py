@@ -11,7 +11,7 @@ import random
 import pytest
 
 from helpers import EDGE_CASES, RANDOM_CASES, TOL, brute_force_components, random_alignment
-from src.w_sop.sop.ranwez import OrigSPScore
+from w_sop.sop.ranwez import OrigSPScore
 
 
 def check_orig_components(orig: OrigSPScore, alignment: list[str], go_cost: float, ge_cost: float):

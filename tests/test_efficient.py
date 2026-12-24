@@ -11,7 +11,7 @@ import random
 import pytest
 
 from helpers import EDGE_CASES, RANDOM_CASES, TOL, brute_force_components, random_alignment
-from src.w_sop.sop.efficient import SPScore
+from w_sop.sop.efficient import SPScore
 
 
 def check_weighted_components(sp: SPScore, alignment: list[str], w: list[float], go_cost: float, ge_cost: float):
